@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T04:05:24.712014+00:00",
+  "generated_at": "2026-12-05T03:57:32.875846+00:00",
   "timezone": "Asia/Singapore",
   "providers": {
     "codex": {
       "first_recorded_date": "2026-09-06",
-      "last_recorded_date": "2026-12-04",
+      "last_recorded_date": "2026-12-05",
       "totals": {
-        "total_tokens": 11694895310,
-        "input_tokens": 11656794269,
-        "output_tokens": 38101041,
-        "cache_read_tokens": 11437906944,
-        "model_calls": 59211
+        "total_tokens": 11695296864,
+        "input_tokens": 11657195461,
+        "output_tokens": 38101403,
+        "cache_read_tokens": 11438199424,
+        "model_calls": 59216
       },
       "last_28_days": {
-        "start_date": "2026-11-07",
-        "end_date": "2026-12-04",
-        "total_tokens": 6945209479,
-        "input_tokens": 6926732174,
-        "output_tokens": 18477305,
-        "cache_read_tokens": 6836080384,
-        "model_calls": 32073,
+        "start_date": "2026-11-08",
+        "end_date": "2026-12-05",
+        "total_tokens": 6809670240,
+        "input_tokens": 6791629436,
+        "output_tokens": 18040804,
+        "cache_read_tokens": 6703990016,
+        "model_calls": 31484,
         "active_days": 28,
-        "average_tokens_per_week": 1736302369.75,
-        "model_calls_per_active_day": 1145.5
+        "average_tokens_per_week": 1702417560.0,
+        "model_calls_per_active_day": 1124.4
       },
       "daily": [
         {
@@ -660,35 +660,43 @@
         },
         {
           "date": "2026-12-04",
-          "total_tokens": 282612578,
-          "input_tokens": 281791522,
-          "output_tokens": 821056,
-          "cache_read_tokens": 279324288,
-          "model_calls": 1577
+          "total_tokens": 282892364,
+          "input_tokens": 282071181,
+          "output_tokens": 821183,
+          "cache_read_tokens": 279603456,
+          "model_calls": 1580
+        },
+        {
+          "date": "2026-12-05",
+          "total_tokens": 121768,
+          "input_tokens": 121533,
+          "output_tokens": 235,
+          "cache_read_tokens": 13312,
+          "model_calls": 2
         }
       ]
     },
     "claude": {
       "first_recorded_date": "2026-08-21",
-      "last_recorded_date": "2026-12-04",
+      "last_recorded_date": "2026-12-05",
       "totals": {
-        "total_tokens": 4706342754,
-        "input_tokens": 4688168493,
-        "output_tokens": 18174261,
-        "cache_read_tokens": 4529407412,
-        "model_calls": 14674
+        "total_tokens": 4826643259,
+        "input_tokens": 4807961695,
+        "output_tokens": 18681564,
+        "cache_read_tokens": 4646399271,
+        "model_calls": 15159
       },
       "last_28_days": {
-        "start_date": "2026-11-07",
-        "end_date": "2026-12-04",
-        "total_tokens": 653543283,
-        "input_tokens": 649945119,
-        "output_tokens": 3598164,
-        "cache_read_tokens": 620435720,
-        "model_calls": 3085,
+        "start_date": "2026-11-08",
+        "end_date": "2026-12-05",
+        "total_tokens": 752681863,
+        "input_tokens": 748637574,
+        "output_tokens": 4044289,
+        "cache_read_tokens": 717155306,
+        "model_calls": 3504,
         "active_days": 28,
-        "average_tokens_per_week": 163385820.75,
-        "model_calls_per_active_day": 110.2
+        "average_tokens_per_week": 188170465.75,
+        "model_calls_per_active_day": 125.1
       },
       "daily": [
         {
@@ -1501,11 +1509,19 @@
         },
         {
           "date": "2026-12-04",
-          "total_tokens": 1030382,
-          "input_tokens": 1023056,
-          "output_tokens": 7326,
-          "cache_read_tokens": 909637,
-          "model_calls": 10
+          "total_tokens": 89604383,
+          "input_tokens": 89201256,
+          "output_tokens": 403127,
+          "cache_read_tokens": 86950200,
+          "model_calls": 350
+        },
+        {
+          "date": "2026-12-05",
+          "total_tokens": 31726504,
+          "input_tokens": 31615002,
+          "output_tokens": 111502,
+          "cache_read_tokens": 30951296,
+          "model_calls": 145
         }
       ]
     }
