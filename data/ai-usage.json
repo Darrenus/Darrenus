@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T05:30:55.004756+00:00",
+  "generated_at": "2026-12-19T08:36:23.723384+00:00",
   "timezone": "Asia/Singapore",
   "providers": {
     "codex": {
       "first_recorded_date": "2026-09-06",
       "last_recorded_date": "2026-12-19",
       "totals": {
-        "total_tokens": 13145106896,
-        "input_tokens": 13102966406,
-        "output_tokens": 42140490,
-        "cache_read_tokens": 12850934044,
-        "model_calls": 66498
+        "total_tokens": 13155284143,
+        "input_tokens": 13113126563,
+        "output_tokens": 42157580,
+        "cache_read_tokens": 12860742520,
+        "model_calls": 66565
       },
       "last_28_days": {
         "start_date": "2026-11-22",
         "end_date": "2026-12-19",
-        "total_tokens": 6248381708,
-        "input_tokens": 6231981779,
-        "output_tokens": 16399929,
-        "cache_read_tokens": 6140357916,
-        "model_calls": 29750,
+        "total_tokens": 6258558955,
+        "input_tokens": 6242141936,
+        "output_tokens": 16417019,
+        "cache_read_tokens": 6150166392,
+        "model_calls": 29817,
         "active_days": 23,
-        "average_tokens_per_week": 1562095427.0,
-        "model_calls_per_active_day": 1293.5
+        "average_tokens_per_week": 1564639738.75,
+        "model_calls_per_active_day": 1296.4
       },
       "daily": [
         {
@@ -740,11 +740,11 @@
         },
         {
           "date": "2026-12-19",
-          "total_tokens": 417204,
-          "input_tokens": 416672,
-          "output_tokens": 532,
-          "cache_read_tokens": 203716,
-          "model_calls": 3
+          "total_tokens": 10594451,
+          "input_tokens": 10576829,
+          "output_tokens": 17622,
+          "cache_read_tokens": 10012192,
+          "model_calls": 70
         }
       ]
     },
@@ -752,23 +752,23 @@
       "first_recorded_date": "2026-08-21",
       "last_recorded_date": "2026-12-19",
       "totals": {
-        "total_tokens": 5404856568,
-        "input_tokens": 5382891286,
-        "output_tokens": 21965282,
-        "cache_read_tokens": 5204911081,
-        "model_calls": 18001
+        "total_tokens": 5434345454,
+        "input_tokens": 5412126252,
+        "output_tokens": 22219202,
+        "cache_read_tokens": 5232661181,
+        "model_calls": 18147
       },
       "last_28_days": {
         "start_date": "2026-11-22",
         "end_date": "2026-12-19",
-        "total_tokens": 1083955196,
-        "input_tokens": 1078027062,
-        "output_tokens": 5928134,
-        "cache_read_tokens": 1048821654,
-        "model_calls": 5206,
+        "total_tokens": 1113444082,
+        "input_tokens": 1107262028,
+        "output_tokens": 6182054,
+        "cache_read_tokens": 1076571754,
+        "model_calls": 5352,
         "active_days": 26,
-        "average_tokens_per_week": 270988799.0,
-        "model_calls_per_active_day": 200.2
+        "average_tokens_per_week": 278361020.5,
+        "model_calls_per_active_day": 205.8
       },
       "daily": [
         {
@@ -1685,11 +1685,11 @@
         },
         {
           "date": "2026-12-19",
-          "total_tokens": 956998,
-          "input_tokens": 951413,
-          "output_tokens": 5585,
-          "cache_read_tokens": 770210,
-          "model_calls": 13
+          "total_tokens": 30445884,
+          "input_tokens": 30186379,
+          "output_tokens": 259505,
+          "cache_read_tokens": 28520310,
+          "model_calls": 159
         }
       ]
     }
