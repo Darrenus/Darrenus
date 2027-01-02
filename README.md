@@ -5,9 +5,9 @@
 <tr>
 <td valign="top" width="58%">
 
-<p>Hi, I'm <a href="https://rong.bio/en/">Rong</a> 👋 I build AI agents and backend systems during my school work and intern. Currently studying MTech in software engineering at <a href="https://www.nus.edu.sg/">NUS</a> in Singapore, after B.S. in computer science at <a href="https://www.kaist.ac.kr/en/">KAIST</a>.</p>
+<p>Hi, I'm <a href="https://rong.bio/en/">Darrenus</a> 👋 I build AI agents and backend systems during my school work and intern. Currently studying MTech in software engineering at <a href="https://www.nus.edu.sg/">NUS</a> in Singapore, after B.S. in computer science at <a href="https://www.kaist.ac.kr/en/">KAIST</a>.</p>
 
-<p>Nowadays, I'm using AI to explore unfamiliar fields, connect ideas, and turn real-world problems into practical solutions. I’m curious about what one person can learn, create, and accomplish with AI.</p>
+<p>Live a healthier, more regular life and interested in Quant, Finance and AI Agent.</p>
 
 <p>These days, I'm building a <a href="https://github.com/Darrenus/coding-agent-from-scratch">coding agent from scratch</a>, exploring reproducible quantitative research with <a href="https://github.com/Darrenus/tickwitness">TickWitness</a>, and developing <a href="https://github.com/ziyangliu-666/lumen-next">Lumen Next</a> an auto-research agent. I enjoy learning about new domains, identifying meaningful problems, and using AI to turn ideas into something useful.</p>
 
